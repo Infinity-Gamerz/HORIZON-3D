@@ -1,0 +1,5 @@
+Horizon 3D
+
+1. Unzip the whole folder (right-click the zip, Extract All).
+2. Open the Horizon-3D folder and double-click index.html. Use Chrome or Edge.
+Keep index.html next to the assets and lib folders.
